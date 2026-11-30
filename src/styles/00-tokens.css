@@ -72,6 +72,7 @@ html.np-ext {
   --np-divider: color-mix(in srgb, var(--md-outline-variant) 70%, transparent);
   --np-hover: color-mix(in srgb, var(--md-on-surface) 8%, transparent);
   --np-press: color-mix(in srgb, var(--md-on-surface) 10%, transparent);
+  --np-visited: color-mix(in srgb, var(--md-on-surface) 50%, var(--md-surface-container-low));
 
   /* Material Symbols（内联 SVG 作为 mask） */
   --np-i-chevron-right: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z'/></svg>");
@@ -127,5 +128,6 @@ html.np-ext.np-dark {
   --md-inverse-on-surface: #2b3231;
   --md-inverse-primary: #006a64;
   --md-scrim: rgba(0, 0, 0, 0.6);
+  --np-visited: color-mix(in srgb, var(--md-on-surface) 42%, var(--md-surface-container-low));
 }
 

@@ -19,7 +19,7 @@ html.np-md {
 html.np-md {
   --rinsp-active-toggler-bg-color: var(--md-secondary-container);
   --rinsp-active-toggler-fg-color: var(--md-on-secondary-container);
-  --rinsp-visited-link-color: var(--md-outline);
+  --rinsp-visited-link-color: var(--np-visited);
   --rinsp-visited-link-hover-color: var(--md-on-surface);
   --rinsp-visited-update-color: var(--md-tertiary);
   --rinsp-visited-update-border-color: var(--md-tertiary-container);

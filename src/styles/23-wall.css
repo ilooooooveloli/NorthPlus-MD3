@@ -105,6 +105,16 @@ html.np-md #wall .section-title a {
   text-decoration: none !important;
 }
 
+html.np-md #wall .section-title a:visited,
+html.np-md #wall .section-title a:visited font {
+  color: var(--np-visited) !important;
+}
+
+html.np-md #wall .section-title a:hover,
+html.np-md #wall .section-title a:hover font {
+  color: var(--md-primary) !important;
+}
+
 html.np-md #wall .section-title a b {
   font-weight: 500 !important;
 }

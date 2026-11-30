@@ -445,6 +445,10 @@ html.np-md #u-wrap .u-table th > a:first-child {
   text-decoration: none !important;
 }
 
+html.np-md #u-wrap .u-table th > a:first-child:visited {
+  color: var(--np-visited) !important;
+}
+
 html.np-md #u-wrap .u-table th > a:first-child:hover {
   color: var(--md-primary) !important;
 }

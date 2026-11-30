@@ -124,11 +124,23 @@ html.np-md table#ajaxtable td[id^="td_"] h3 a {
   text-decoration: none !important;
 }
 
-html.np-md table#ajaxtable td[id^="td_"] h3 a:visited {
-  color: var(--md-on-surface-variant) !important;
+html.np-md table#ajaxtable td[id^="td_"] h3 a:visited,
+html.np-md table#ajaxtable td[id^="td_"] h3 a:visited font,
+html.np-md body.rinsp-visited-thread-view-mode table#ajaxtable tr.rinsp-thread-visited td[id^="td_"] h3 a,
+html.np-md body.rinsp-visited-thread-view-mode table#ajaxtable tr.rinsp-thread-visited td[id^="td_"] h3 a font {
+  color: var(--np-visited) !important;
 }
 
-html.np-md table#ajaxtable td[id^="td_"] h3 a:hover {
+html.np-md body.rinsp-visited-thread-view-mode table#ajaxtable tr.rinsp-thread-visited td[id^="td_"] h3,
+html.np-md body.rinsp-visited-thread-view-mode table#ajaxtable tr.rinsp-thread-visited td[id^="td_"] h3 a font,
+html.np-md body.rinsp-visited-thread-view-mode table#ajaxtable tr.rinsp-thread-visited td[id^="td_"] h3 a b {
+  font-weight: 400 !important;
+}
+
+html.np-md table#ajaxtable td[id^="td_"] h3 a:hover,
+html.np-md table#ajaxtable td[id^="td_"] h3 a:hover font,
+html.np-md body.rinsp-visited-thread-view-mode table#ajaxtable tr.rinsp-thread-visited td[id^="td_"] h3 a:hover,
+html.np-md body.rinsp-visited-thread-view-mode table#ajaxtable tr.rinsp-thread-visited td[id^="td_"] h3 a:hover font {
   color: var(--md-primary) !important;
 }
 

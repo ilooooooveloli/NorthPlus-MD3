@@ -69,14 +69,22 @@ html.np-md #u-wrap .u-table th > a.rinsp-gf-link + a {
   text-decoration: none !important;
 }
 
+html.np-md #u-wrap .u-table th > a.rinsp-gf-link + a:visited {
+  color: var(--np-visited) !important;
+}
+
 html.np-md #u-wrap .u-table th > a.rinsp-gf-link + a:hover {
   color: var(--md-primary) !important;
 }
 
 /* 已读过的帖子（凛+ 标记）标题弱化 */
 html.np-md #u-wrap .u-table tr.rinsp-thread-visited th > a:not(.rinsp-gf-link) {
-  color: var(--md-on-surface-variant) !important;
+  color: var(--np-visited) !important;
   font-weight: 400 !important;
+}
+
+html.np-md #u-wrap .u-table tr.rinsp-thread-visited th > a:not(.rinsp-gf-link):hover {
+  color: var(--md-primary) !important;
 }
 
 html.np-md #u-wrap .u-table th {
